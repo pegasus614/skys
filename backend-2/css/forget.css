@@ -1,0 +1,47 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+}
+.banner{
+    width: 40%;
+    height: 300px;
+    margin-top: 30px;
+    margin-left: 30%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding-top: 20px;
+    border: solid gray;
+    border-radius: 10pc;
+    color: white;
+}
+input{
+    width: 70%;
+    height: 40px;
+    border-radius: 10px;
+    margin-left: 15%;
+    margin-top: 20px;
+    text-align: center;
+    background-color: black;
+}
+button{
+    width: 20%;
+    height: 30px;
+    margin-top: 10px;
+    margin-left: 40%;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    border: solid gray;
+}
+button:hover{
+    color: rgb(16,61,16);
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color: rgb(16, 61, 16);
+}

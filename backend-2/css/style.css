@@ -1,0 +1,57 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: black;
+}
+.banner{
+    width: 30%;
+    height: 500px;
+    margin-left: 30%;
+    margin-top: 50px;
+    padding-top: 30px;
+    padding-left: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+    border-radius: 10pc;
+    border: solid gray;
+}
+.banner-1{
+    width: 40%;
+    height: 70px;
+    background-image: url('../image/colorlib-logo-top.webp');
+    background-repeat: no-repeat;
+    background-size: contain;
+   margin-left: 30%;
+}
+input{
+    width: 50%;
+    height: 40px;
+    margin-left: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+button{
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    margin-left: 33%;
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+    border: solid gray;
+}
+button:hover{
+    color: rgb(16, 61, 16);
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color: rgb(16, 61, 16);
+}
